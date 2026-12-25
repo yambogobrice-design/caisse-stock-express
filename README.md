@@ -102,7 +102,7 @@ Application mobile **Flutter** de gestion commerciale **offline-first** conçue 
 
 ### Documents du projet
 - [`docs/DOSSIER_ARCHITECTURE.md`](docs/DOSSIER_ARCHITECTURE.md) : besoin, user stories, architecture, comparatif des choix techniques, modèle de données, endpoints API, permissions, sécurité, déclaration IA générative.
-- [`docs/RAPPORT_TESTS.md`](docs/RAPPORT_TESTS.md) : stratégie, 68 tests automatisés + intégration, scénarios manuels, appareils testés, limites.
+- [`docs/RAPPORT_TESTS.md`](docs/RAPPORT_TESTS.md) : stratégie, 68 tests automatisés + intégration, scénarios manuels, appareils testés, limites — également disponible en **PDF** : [`docs/RAPPORT_TESTS.pdf`](docs/RAPPORT_TESTS.pdf) (page de garde 2iE, auteurs YAMBOGO Brice et BAKO Hakira ; généré par `dart run tool/generate_report_pdf.dart`).
 - [`docs/NOTICE_DEPLOIEMENT.md`](docs/NOTICE_DEPLOIEMENT.md) : prérequis, configuration Supabase, build APK/App Bundle, keystore, déploiement, IA locale, dépannage.
 
 ---

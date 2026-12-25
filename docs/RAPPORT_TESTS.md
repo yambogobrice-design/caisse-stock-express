@@ -1,5 +1,7 @@
 # Rapport de tests — Caisse & Stock Express
 
+> **Version PDF** : `docs/RAPPORT_TESTS.pdf` — page de garde 2iE, auteurs : YAMBOGO Brice et BAKO Hakira. Régénération : `dart run tool/generate_report_pdf.dart`.
+
 ## 1. Stratégie et périmètre
 
 Stratégie en pyramide : logique pure et dépôts (unitaires) → interface (widgets) → parcours complet sur appareil (intégration) → vérifications manuelles. La base SQLite est en mémoire pour les tests (`AppDatabase.forTesting(NativeDatabase.memory())`), la synchronisation et l'IA locale sont simulées par des backends de test (`FakeSyncBackend`, `FakeAssistantBackend`) afin de tester les scénarios rares (conflits, backoff, erreurs réseau, appareil non compatible).
